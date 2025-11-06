@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /temple-tours
+Allow: /tours
+Allow: /contact
+
+# Block admin or private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /api/
+
+# Crawl delay (be nice to servers)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://babutravel.in/sitemap.xml
+
+# Additional directives for better SEO
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block unnecessary file types
+User-agent: *
+Disallow: /*.pdf$
+Disallow: /*.doc$
+Disallow: /*.docx$
+Disallow: /temp/
+Disallow: /cache/ 
