@@ -3,7 +3,31 @@
   "name": "babu-travels",
   "rewrites": [
     {
-      "source": "/((?!assets/|.*\\..*).*)",
+      "source": "/about-best-travel-agency-ariyalur",
+      "destination": "/pages/about-best-travel-agency-ariyalur.html"
+    },
+    {
+      "source": "/travel-services-ariyalur",
+      "destination": "/pages/travel-services-ariyalur.html"
+    },
+    {
+      "source": "/contact-travel-agency-ariyalur",
+      "destination": "/pages/contact-travel-agency-ariyalur.html"
+    },
+    {
+      "source": "/temple-tour-packages-ariyalur",
+      "destination": "/pages/temple-tour-packages-ariyalur.html"
+    },
+    {
+      "source": "/tour-packages-ariyalur",
+      "destination": "/pages/tour-packages-ariyalur.html"
+    },
+    {
+      "source": "/vehicle-rentals-ariyalur",
+      "destination": "/pages/vehicle-rentals-ariyalur.html"
+    },
+    {
+      "source": "/((?!assets/|pages/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ],
