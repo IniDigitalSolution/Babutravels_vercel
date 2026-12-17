@@ -3,7 +3,7 @@
   "name": "babu-travels",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!assets/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ],
@@ -81,6 +81,5 @@
       ]
     }
   ],
-  "cleanUrls": true,
   "trailingSlash": false
 }
